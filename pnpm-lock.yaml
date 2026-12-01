@@ -11,9 +11,6 @@ importers:
       '@formulajs/formulajs':
         specifier: ^4.5.3
         version: 4.5.6
-      bignumber.js:
-        specifier: ^9.3.1
-        version: 9.3.1
       dinero.js:
         specifier: ^2.0.2
         version: 2.0.2
@@ -30,6 +27,9 @@ importers:
       '@vitest/ui':
         specifier: 4.0.1
         version: 4.0.1(vitest@4.0.18)
+      bignumber.js:
+        specifier: ^11.1.5
+        version: 11.1.5
       bumpp:
         specifier: ^10.4.1
         version: 10.4.1(magicast@0.3.5)
@@ -997,8 +997,8 @@ packages:
     resolution: {integrity: sha512-Al3nHGQGqDYqqinXhQzmwmcRToe/3WyBv4N8aZc5Pef8xw2neZlR9VPi84Sa23JtgWcucu18HxVZrnI0fn2etw==}
     engines: {node: '>=0.8'}
 
-  bignumber.js@9.3.1:
-    resolution: {integrity: sha512-Ko0uX15oIUS7wJ3Rb30Fs6SkVbLmPBAKdlm7q9+ak9bbIeFf0MwuBsQV6z7+X768/cHsfg+WlysDWJcmthjsjQ==}
+  bignumber.js@11.1.5:
+    resolution: {integrity: sha512-6WmzCNtUnfKpbozq+hOgWaZMMzORmYBwF1xZScyoIX3QRYWeKTtxxwDOW5tIz7C9BdjkIYHGTcelCLkXg0mndw==}
 
   birpc@4.0.0:
     resolution: {integrity: sha512-LShSxJP0KTmd101b6DRyGBj57LZxSDYWKitQNW/mi8GRMvZb078Uf9+pveax1DrVL89vm7mWe+TovdI/UDOuPw==}
@@ -3016,7 +3016,7 @@ snapshots:
 
   bessel@1.0.2: {}
 
-  bignumber.js@9.3.1: {}
+  bignumber.js@11.1.5: {}
 
   birpc@4.0.0: {}
 
